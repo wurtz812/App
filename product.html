@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Business App</title>
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+  <header>
+    <h1>Product Categories</h1>
+  <nav>
+    <a href="../home/index.html">Home</a>
+    <a href="../products/product.html">Products</a>
+    <a href="../orders/checkout.html">Orders</a>
+    <a href="../auth/signin.html" id="signinLink">Sign In</a>
+    <a href="../auth/signup.html" id="signupLink">Sign Up</a>
+    <span id="userDisplay" style="margin-left: 15px; font-weight: bold;"></span>
+    <button id="logoutBtn" style="display:none; margin-left:10px;">Logout</button>
+  </header>
+
+<main class="content-container">
+  <h1>Products</h1>
+  
+  <div class="search-filter">
+    <input type="text" id="searchInput" placeholder="Search products...">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="electronics">Electronics</option>
+      <option value="fashion">Fashion</option>
+      <option value="home">Home</option>
+    </select>
+  </div>
+
+  <div id="productList" class="product-grid">
+    <!-- Products will be rendered here -->
+    
+  </div>
+</main>
+
+  <main class="content-container">
+    <div class="product-card">
+      <h3>Electronics</h3>
+      <p>Smartphones, laptops, accessories...</p>
+      <button onclick="location.href='product-detail.html'">View Products</button>
+    </div>
+    <div class="product-card">
+      <h3>Fashion</h3>
+      <p>Clothes, shoes, bags...</p>
+      <button onclick="location.href='product-detail.html'">View Products</button>
+    </div>
+    <div class="product-card fade-in-up">
+  <h3>Food</h3>
+  <p>Beans, Coffee, ... </p>
+  <button onclick="location.href='product.json'">View Products</button>
+</div>
+  </main>
+
+  <script src="../js/scripts.js"></script>
+</body>
+</html>
